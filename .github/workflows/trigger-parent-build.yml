@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - 268-githubaction-run-lint-and-build-of-xyna-modeller
   pull_request:
     branches:
       - main
