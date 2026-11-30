@@ -1,0 +1,20 @@
+name: Trigger Parent Build
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  trigger-parent:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger parent repo workflow
+        run: |
+          curl -X POST https://api.github.com/repos/Xyna-Factory/xyna-modeller/dispatches \
+            -H "Accept: application/vnd.github.v3+json" \
+            -H "Authorization: token ${{ secrets.GITHUB_TOKEN }}" \
+            -d '{"event_type":"child-repo-update","client_payload":{"repository":"'"${GITHUB_REPOSITORY}"'","branch":"'"${GITHUB_REF#refs/heads/}"'"}}'
