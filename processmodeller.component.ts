@@ -386,7 +386,7 @@ export class ProcessmodellerComponent extends RouteComponent implements OnInit, 
                 item = {
                     name: signal(document.name),
                     icon: 'tb-workflow',
-                    iconStyle: 'modeller',
+                    iconStyle: "modeller",
                     component: ServiceGroupComponent,
                     closable: true,
                     closeTooltip: this.i18nService.translateSignal('pmod.toolbar.close-tooltip'),
