@@ -373,7 +373,7 @@ export class ProcessmodellerComponent extends RouteComponent implements OnInit, 
             case document instanceof ExceptionTypeDocumentModel: {
                 item = {
                     name: signal(document.name),
-                    icon: 'tb-exception',
+                    icon: "tb-exception",
                     iconStyle: 'modeller',
                     component: ExceptionTypeComponent,
                     closable: true,
@@ -385,7 +385,7 @@ export class ProcessmodellerComponent extends RouteComponent implements OnInit, 
             case document instanceof ServiceGroupDocumentModel: {
                 item = {
                     name: signal(document.name),
-                    icon: "tb-workflow",
+                    icon: 'tb-workflow',
                     iconStyle: 'modeller',
                     component: ServiceGroupComponent,
                     closable: true,
