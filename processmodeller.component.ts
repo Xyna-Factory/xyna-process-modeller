@@ -289,7 +289,7 @@ export class ProcessmodellerComponent extends RouteComponent implements OnInit, 
 
         // open document(s) from URL
         this.urlProcessed = true;
-        const describers = this.queryParamService.getParamsStartWith('tab')
+        const describers = this.queryParamService.getParamsStartWith("tab")
             // @ts-expect-error(TODO:)
             .map(tab => JSON.parse(decodeURI(tab.value)) as { rtc: string; fqn: string; type: XmomObjectType })
             .map(tab => ({
