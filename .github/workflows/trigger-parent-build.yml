@@ -16,3 +16,4 @@ jobs:
     with:
       repository: ${{ github.repository }}
       branch: ${{ github.ref_name }}
+      path: impl/projects/xyna/src/app/xfm/processmodeller
