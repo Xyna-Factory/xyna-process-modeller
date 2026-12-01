@@ -395,6 +395,7 @@ export class ProcessmodellerComponent extends RouteComponent implements OnInit, 
             } break;
         }
 
+        // @ts-expect-error(TODO:)
         document.tabBarItem = item;
         // @ts-expect-error(TODO:)
         return item;
