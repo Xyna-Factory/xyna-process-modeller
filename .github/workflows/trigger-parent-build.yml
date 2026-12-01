@@ -5,14 +5,13 @@ on:
   push:
     branches:
       - main
-      - 268-githubaction-run-lint-and-build-of-xyna-modeller
   pull_request:
     branches:
       - main
 
 jobs:
   trigger-parent:
-    uses: Xyna-Factory/xyna-modeller/.github/workflows/eslint-and-build-on-submodule-update.yml@439-build-and-run-eslint-on-subrepo-prs
+    uses: Xyna-Factory/xyna-modeller/.github/workflows/eslint-and-build-on-submodule-update.yml@main
     with:
       repository: ${{ github.repository }}
       branch: ${{ github.ref_name }}
