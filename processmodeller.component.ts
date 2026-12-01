@@ -373,7 +373,7 @@ export class ProcessmodellerComponent extends RouteComponent implements OnInit, 
             case document instanceof ExceptionTypeDocumentModel: {
                 item = {
                     name: signal(document.name),
-                    icon: "tb-exception",
+                    icon: 'tb-exception',
                     iconStyle: 'modeller',
                     component: ExceptionTypeComponent,
                     closable: true,
@@ -395,7 +395,6 @@ export class ProcessmodellerComponent extends RouteComponent implements OnInit, 
             } break;
         }
 
-        // @ts-expect-error(TODO:)
         document.tabBarItem = item;
         // @ts-expect-error(TODO:)
         return item;
