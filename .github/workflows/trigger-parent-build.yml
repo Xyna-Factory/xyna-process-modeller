@@ -1,0 +1,18 @@
+name: Trigger Parent Build
+# Trigger
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  trigger-parent:
+    uses: Xyna-Factory/xyna-modeller/.github/workflows/eslint-and-build-on-submodule-update.yml@main
+    with:
+      repository: ${{ github.repository }}
+      branch: ${{ github.ref_name }}
+      path: impl/projects/xyna/src/app/xfm/processmodeller
